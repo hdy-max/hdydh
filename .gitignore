@@ -1,0 +1,32 @@
+# ── Python ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ─────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── IDE / Editor ────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── 项目输出（自动生成，无需版本控制） ────────────
+project/data/school.xlsx
+project/A_feature_engineering/output/
+project/B_modeling/output/
+project/C_visualization/output/
+
+# ── 环境 / 系统 ────────────────────────────────────
+.env
+.venv/
+venv/
+conda_env/
+
